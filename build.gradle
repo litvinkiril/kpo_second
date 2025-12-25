@@ -1,0 +1,20 @@
+plugins {
+    id 'application'
+}
+
+group = 'edu.hse'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+application {
+    mainClass = 'edu.hse.bankapp.app.Main'
+}
